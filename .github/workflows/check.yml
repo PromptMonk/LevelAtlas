@@ -12,3 +12,5 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 tests/validate.py
       - run: node tests/logic.cjs
+
+      - run: node pocket-unlock.test.cjs
