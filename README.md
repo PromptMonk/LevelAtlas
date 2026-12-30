@@ -55,7 +55,7 @@ You don't need to be a professional game developer. You don't need to build an e
 
 Your name belongs in your world's credits. Every contribution matters, from a playful sketch to a complete game.
 
-**Development note:** the new Pocket runtime has three trusted modular game scripts. The contribution interface for additional worlds is still evolving; propose an idea first rather than assuming the older `levels/template/` is a drop-in Pocket module. See [contributing guide](CONTRIBUTING.md) and [current Pocket design and tests](docs/POCKET-THREE.md).
+**Creator API v1:** [Level Plugin API / 关卡插件接口](docs/LEVEL-PLUGIN-API.md) defines how every new world gets its own folder, communicates completion to the Pocket host, and passes review. The host loader and reference harness are the next implementation milestone; the three live worlds still use the current runtime. Reserve a slot first. See [contributing guide](CONTRIBUTING.md) and [current Pocket design and tests](docs/POCKET-THREE.md).
 
 ## 中文 · 一起创造百关无界
 
@@ -67,7 +67,7 @@ Your name belongs in your world's credits. Every contribution matters, from a pl
 
 - 每关目标约 1–3 分钟，手机操作优先。
 - 通关自动开启下一扇门，不能跳过未解锁关卡。
-- 先在 GitHub 提交关卡构想，确认后再开发、测试、贡献代码，作者署名保留。
+- 先在 GitHub 提交关卡构想，确认后在独立目录开发、测试及提交 PR；作者署名保留。参阅[关卡插件接口 V1](docs/LEVEL-PLUGIN-API.md)（加载器待实现）。
 
 [**立即试玩**](https://promptmonk.github.io/LevelAtlas/) · [**提交你的关卡创意**](https://github.com/PromptMonk/LevelAtlas/issues/new/choose)
 
@@ -95,7 +95,8 @@ For the full mobile Chromium test and game design details, see [Pocket design an
 
 - [x] Mobile-first title screen, original pixel art and three playable worlds.
 - [x] Sequential unlocks, automatic door transitions, bilingual controls and local progress.
-- [ ] A documented, safe modular submission workflow for new levels.
+- [x] Level plugin API v1 and modular contribution workflow defined.
+- [ ] Implement the v1 isolated loader, manifest checks, and reference harness.
 - [ ] Community-built worlds, more languages and accessibility improvements.
 - [ ] Creator showcases and community events.
 
