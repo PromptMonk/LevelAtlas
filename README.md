@@ -1,46 +1,112 @@
-# LevelAtlas · 百关无界
+<div align="center">
 
-**100 Levels. 100 Visions. One World.**  
-100 个关卡，100 种创意，一个世界。
+# 🌍 LevelAtlas · 百关无界
 
-LevelAtlas is an open-source browser game built as a relay of independent mini-games. Each level can have its own genre, artwork and mechanics, while sharing one level map and progress system. Everyone is welcome to contribute; no payment or account is required to play.
+## **100 Levels. 100 Visions. One World.**
 
-百关无界是一款全球共创的开源网页游戏。每一关都可以由不同的创作者设计，使用不同主题、风格和玩法，共享关卡地图与通关进度。欢迎所有玩家和开发者参与。
+**Imagine a game where every door opens into a world imagined by someone different.**
 
-## Play online / 在线试玩
+[**🎮 PLAY NOW / 立即闯关**](https://promptmonk.github.io/LevelAtlas/) · [**💡 CREATE A LEVEL / 创作你的关卡**](https://github.com/PromptMonk/LevelAtlas/issues/new/choose)
 
-**[Play LevelAtlas / 开始闯关](https://promptmonk.github.io/LevelAtlas/)**
+**3 / 100 worlds playable** · 97 waiting to be imagined · MIT open source
 
-A portrait-first experience with three original worlds (sky runner, sliding puzzle, pulse survival), automatic pixel-door transitions, and sequential unlocking. The next world opens only after clearing the previous one; unlocked levels can be replayed. 97 slots await creators.
+[![Play LevelAtlas](docs/showcase-title.png)](https://promptmonk.github.io/LevelAtlas/)
 
-手机竖屏优先，三种原创玩法，通关后自动开启下一关。已解锁关卡可以回玩。
+English · [简体中文](#中文--一起创造百关无界)
 
-## Try the prototype / 本地试玩
+</div>
 
-Python 3 or any static HTTP server is sufficient. From this directory:
+## Let's build a game no single imagination could create.
+
+What if developers, artists, puzzle makers and dreamers from all over the world built one game together, one level at a time?
+
+That's **LevelAtlas**. Every door leads to a new surprise. One level might be a joyful pixel-art adventure, the next a mind-bending puzzle, the next a world with a style we haven't imagined yet. Each creator brings their own personality, culture and ideas. We share one rule: **make it fun.**
+
+We want to make a game worth remembering, and we want to build it with you. Whether this is your first game or your hundredth, your level could become someone's favorite.
+
+## 🎮 The first three worlds
+
+Each game is designed for a short, satisfying 1–3 minute adventure. Play on your phone or computer. Clear a world to open the next door.
+
+| 001 · Sugar Express | 002 · Aurora Rink | 003 · Pulse Harbor |
+| :---: | :---: | :---: |
+| <img src="docs/showcase-001.png" alt="Sugar Express gameplay: jumping over spikes and collecting gems" width="245"> | <img src="docs/showcase-002.png" alt="Aurora Rink gameplay: sliding a penguin through an ice maze" width="245"> | <img src="docs/showcase-003.png" alt="Pulse Harbor gameplay: collecting stars and evading the boss" width="245"> |
+| **Sky runner** · Double-jump across six stretches of islands. Collect gems and reach the door. | **Slide puzzle** · Navigate six icy boards, collect blossoms and discover clever routes. | **Survival** · Dodge waves, choose upgrades and challenge the final star core. |
+
+*Actual game screenshots. The other 97 worlds are not built yet. That's where you come in.*
+
+[**Start your adventure →**](https://promptmonk.github.io/LevelAtlas/)
+
+## ✨ The next world is yours
+
+You don't need to be a professional game developer. You don't need to build an entire game. **Just bring one great idea to life.**
+
+- 🎨 **Artists:** invent a visual style, character, world or atmosphere.
+- 🧩 **Game designers:** dream up an unexpected mechanic or puzzle.
+- 💻 **Developers:** create a polished little game that feels great to play on a phone.
+- 🌐 **Players and translators:** test, share feedback and help make the experience accessible to more people.
+
+### How to join the adventure
+
+1. [**Propose a level**](https://github.com/PromptMonk/LevelAtlas/issues/new/choose). Tell us your idea, genre, proposed slot and how the player wins.
+2. Once a maintainer confirms the slot and integration approach, design an original playable world. Aim for one memorable mechanic, intuitive mobile controls, and 1–3 minutes of discovery or challenge.
+3. Test it on mobile and desktop. Include credits, compatible asset licenses, a short gameplay capture and test notes.
+4. Open a pull request. We'll review the experience and code together.
+
+Your name belongs in your world's credits. Every contribution matters, from a playful sketch to a complete game.
+
+**Development note:** the new Pocket runtime has three trusted modular game scripts. The contribution interface for additional worlds is still evolving; propose an idea first rather than assuming the older `levels/template/` is a drop-in Pocket module. See [contributing guide](CONTRIBUTING.md) and [current Pocket design and tests](docs/POCKET-THREE.md).
+
+## 中文 · 一起创造百关无界
+
+**如果每一扇门背后，都是来自另一个创作者的奇妙世界，会怎么样？**
+
+百关无界是一款全球共创的开源游戏。我们希望 100 个关卡拥有 100 种创意：跑酷、解谜、冒险、甚至完全不同的画风和玩法。来自不同国家、拥有不同经历的创作者，可以共同完成一段真正有趣的旅程。
+
+现在已有三个原创世界可以试玩，还有 97 个等待创造。无论你是程序员、设计师、像素艺术家、学生，还是纯粹热爱游戏的人，都欢迎加入。你不必独自做一整款游戏，只需要带来一个精彩的关卡。
+
+- 每关目标约 1–3 分钟，手机操作优先。
+- 通关自动开启下一扇门，不能跳过未解锁关卡。
+- 先在 GitHub 提交关卡构想，确认后再开发、测试、贡献代码，作者署名保留。
+
+[**立即试玩**](https://promptmonk.github.io/LevelAtlas/) · [**提交你的关卡创意**](https://github.com/PromptMonk/LevelAtlas/issues/new/choose)
+
+**让我们一起做出一款全世界都会想玩的游戏！**
+
+## 🛠 Local development / 本地运行
 
 ```sh
 python3 -m http.server 8080
 ```
 
-Open http://localhost:8080. No build step or external dependencies. Progress is local to the browser. The first three levels are working prototype levels; the remaining 97 are unbuilt placeholders, not promised releases.
+Open [http://localhost:8080](http://localhost:8080). No build step, no login and no external runtime dependencies. Progress is saved locally in your browser.
 
-## Contribution / 参与共创
+Regression tests:
 
-The modular runtime contract is being adapted to the Pocket experience. Submit an issue with your level idea first; the existing `levels/template/` and `docs/LEVEL_API.md` are development references until the next Pocket API is ready.
+```sh
+node pocket-unlock.test.cjs
+python3 tests/validate.py
+node tests/logic.cjs
+```
 
-1. Open an issue with your level idea and proposed slot. A maintainer confirms the slot before development.
-2. Copy `levels/template/` to the assigned folder, write your own mechanics and include credits and asset licensing.
-3. Add metadata to `levels.json` and test your level in the game shell on desktop and mobile.
-4. Submit a pull request with a short gameplay capture and test notes. See [CONTRIBUTING](CONTRIBUTING.md) and [level contract](docs/LEVEL_API.md).
+For the full mobile Chromium test and game design details, see [Pocket design and validation](docs/POCKET-THREE.md).
 
-## Roadmap / 路线图
+## 🚀 Road to 100 / 通往百关
 
-- V0.2 Pocket preview: portrait touch controls, three [Pocket worlds](docs/POCKET-THREE.md), automatic progression, sequential unlocking, local progress.
-- Regression test: `node pocket-unlock.test.cjs`.
-- Next: modular Pocket level contract, accessibility and quality improvements.
-- Future: community level events, vetted translations, verified scoring if needed.
+- [x] Mobile-first title screen, original pixel art and three playable worlds.
+- [x] Sequential unlocks, automatic door transitions, bilingual controls and local progress.
+- [ ] A documented, safe modular submission workflow for new levels.
+- [ ] Community-built worlds, more languages and accessibility improvements.
+- [ ] Creator showcases and community events.
 
-[Design and product goals](docs/PRODUCT.md) · [Sprint 0](docs/SPRINT_0.md)
+[Product goals](docs/PRODUCT.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [MIT license](LICENSE)
 
-Code is MIT-licensed. External assets must have compatible rights and explicit attribution. No proprietary work assets, unlicensed music, remote tracking or copied game code.
+Code is MIT-licensed. Contributions must use original or compatibly licensed assets with clear attribution. No copied game code, unlicensed music, remote tracking or proprietary work assets.
+
+<div align="center">
+
+### 🚪 One hundred doors. Infinite imagination.
+
+**Open the next one with us.**
+
+</div>
