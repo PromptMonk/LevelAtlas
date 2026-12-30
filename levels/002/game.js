@@ -1,0 +1,9 @@
+'use strict';
+const zh=Atlas.lang==='zh';document.documentElement.lang=zh?'zh-CN':'en';const $=id=>document.getElementById(id);
+$('title').textContent=zh?'记忆信号':'Signal Recall';$('instruction').textContent=zh?'观看序列，再按顺序点击。连续完成三轮。':'Watch the sequence, then repeat it. Clear three rounds.';
+const symbols=['◆','●','▲','■'];const sequence=[];let round=0,idx=0,accept=false,won=false;const grid=$('board');grid.style.gridTemplateColumns='repeat(2,1fr)';const buttons=[];
+for(let i=0;i<4;i++){const btn=document.createElement('button');btn.className='signal';btn.textContent=symbols[i];btn.disabled=true;btn.onclick=()=>choose(i);buttons.push(btn);grid.append(btn)}
+const go=document.createElement('button');go.textContent=zh?'开始':'Start';$('controls').style.display='block';$('controls').append(go);
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));async function show(){accept=false;go.disabled=true;buttons.forEach(x=>x.disabled=true);$('note').textContent=zh?'观察 · 第'+(round+1)+'轮':'Watch · Round '+(round+1);await sleep(250);for(const n of sequence){buttons[n].classList.add('lit');await sleep(520);buttons[n].classList.remove('lit');await sleep(180)}idx=0;accept=true;buttons.forEach(x=>x.disabled=false);$('note').textContent=zh?'轮到你了！':'Your turn!'}
+function add(){sequence.push(Math.floor(Math.random()*4))}function choose(i){if(!accept||won)return;if(i!==sequence[idx]){accept=false;buttons.forEach(x=>x.disabled=true);$('note').textContent=zh?'序列错误，再试一次。':'Wrong pattern. Try again.';go.disabled=false;go.textContent=zh?'重试':'Retry';return}idx++;if(idx===sequence.length){round++;accept=false;if(round===3){won=true;buttons.forEach(x=>x.disabled=true);$('note').textContent=zh?'所有信号已恢复！':'All signals restored!';Atlas.complete();return}add();show()}}
+go.onclick=()=>{if(!sequence.length){add();add();add()}show()};
