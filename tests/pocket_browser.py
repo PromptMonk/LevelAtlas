@@ -25,6 +25,31 @@ with sync_playwright() as pw:
             print(w,r['y']+r['height'])
             assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
             assert p.evaluate("Array.from(document.querySelectorAll('#controls button')).every(b=>b.getBoundingClientRect().left>=0&&b.getBoundingClientRect().right<=innerWidth)")
+    assert p.is_visible('#cover') and not p.is_visible('#app')
+    assert p.evaluate("localStorage.getItem('levelatlas.pocket.v02')") is None
+    assert p.inner_text('#play')=='开始闯关'
+    for w,h in [(320,568),(375,812),(430,932),(1200,780)]:
+        p.set_viewport_size(dict(width=w,height=h))
+        for selector in ['#coverLang','#play','#destination','#wordmark']:
+            r=p.locator(selector).bounding_box()
+            assert 0<=r['x']<=w-r['width'] and 0<=r['y']<=h-r['height']
+    p.emulate_media(reduced_motion='reduce')
+    advance(20)
+    still=p.locator('#panorama').evaluate('c=>c.toDataURL()')
+    advance(90)
+    assert still==p.locator('#panorama').evaluate('c=>c.toDataURL()')
+    p.emulate_media(reduced_motion='no-preference')
+    advance(60)
+    assert still!=p.locator('#panorama').evaluate('c=>c.toDataURL()')
+    p.set_viewport_size(dict(width=320,height=568))
+    tap('#coverLang')
+    assert p.inner_text('#play')=='Start adventure'
+    tap('#play')
+    assert p.inner_text('#title')=='Sugar Express'
+    tap('#lang')
+    tap('#home')
+    assert p.inner_text('#play')=='继续冒险'
+    tap('#play')
     layout()
     tap('#lang')
     assert p.inner_text('#title')=='Sugar Express'
@@ -50,6 +75,9 @@ with sync_playwright() as pw:
         advance(55)
     p.wait_for_function("document.querySelector('#title').textContent==='Pulse Harbor'",polling=100,timeout=3500)
     p.reload()
+    assert p.inner_text('#play')=='Continue'
+    assert '003' in p.inner_text('#destination')
+    tap('#play')
     layout()
     assert p.inner_text('#title')=='Pulse Harbor'
     tap('#game')
@@ -69,6 +97,14 @@ with sync_playwright() as pw:
     tap('#again')
     assert p.inner_text('#title')=='Sugar Express'
     assert not p.is_disabled('#next')
+    tap('#home')
+    assert '001' in p.inner_text('#destination')
+    p.evaluate('''localStorage.setItem("levelatlas.pocket.v02",
+        JSON.stringify({lang:"zh",last:2,cleared:[0]}))''')
+    p.reload()
+    assert '002' in p.inner_text('#destination')
+    tap('#play')
+    assert p.inner_text('#title')=='极光冰庭' and p.is_disabled('#next')
     assert not errors,errors
     print('PASS Chromium')
     browser.close()
