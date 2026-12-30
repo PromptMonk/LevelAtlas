@@ -11,7 +11,7 @@ LevelAtlas is an open-source browser game built as a relay of independent mini-g
 
 **[Play LevelAtlas / 开始闯关](https://promptmonk.github.io/LevelAtlas/)**
 
-A portrait-first experience with three original worlds (platformer, crate puzzle, rescue action), automatic pixel-door transitions, and sequential unlocking. The next world opens only after clearing the previous one; unlocked levels can be replayed. 97 slots await creators.
+A portrait-first experience with three original worlds (sky runner, sliding puzzle, pulse survival), automatic pixel-door transitions, and sequential unlocking. The next world opens only after clearing the previous one; unlocked levels can be replayed. 97 slots await creators.
 
 手机竖屏优先，三种原创玩法，通关后自动开启下一关。已解锁关卡可以回玩。
 
@@ -36,7 +36,7 @@ The modular runtime contract is being adapted to the Pocket experience. Submit a
 
 ## Roadmap / 路线图
 
-- V0.2 Pocket preview: portrait touch controls, three new games, automatic progression, sequential unlocking, local progress.
+- V0.2 Pocket preview: portrait touch controls, three [Pocket worlds](docs/POCKET-THREE.md), automatic progression, sequential unlocking, local progress.
 - Regression test: `node pocket-unlock.test.cjs`.
 - Next: modular Pocket level contract, accessibility and quality improvements.
 - Future: community level events, vetted translations, verified scoring if needed.
