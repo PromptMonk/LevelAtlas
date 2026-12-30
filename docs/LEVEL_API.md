@@ -1,4 +1,6 @@
-# Level contract v1 / 关卡接口
+# Legacy level contract / 历史关卡接口
+
+> **Archived, not the current contribution standard.** For new Pocket worlds 004–100, read the [Level Plugin API v1 / 关卡插件接口 V1](LEVEL-PLUGIN-API.md). This document describes the pre-Pocket prototype only; do not use its paths or messages for new worlds. The Pocket v1 loader is not yet implemented.
 
 Each level is a separate directory with index.html and assets, loaded inside an iframe with sandbox="allow-scripts". Do not add allow-same-origin, popups, forms or downloads. All code and media must be reviewed. Sandbox is a defense-in-depth boundary, not proof that arbitrary PRs are safe.
 
