@@ -1,0 +1,23 @@
+name: Propose a level / 认领关卡
+description: Suggest an original mini-game for LevelAtlas.
+title: "[Level proposal] "
+labels: []
+body:
+  - type: input
+    attributes:
+      label: Preferred slot / 关卡编号
+      placeholder: "004–100 or no preference"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Gameplay concept / 玩法
+      description: Explain the controls, win condition, difficulty and estimated playtime.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Assets and availability / 素材与时间
+      description: State intended asset licenses and estimated development timeline.
+    validations:
+      required: true
