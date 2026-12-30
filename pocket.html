@@ -2,7 +2,32 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fff8eb"><title>LevelAtlas · 百关无界 | Pocket Edition</title>
 <style>
 :root{color-scheme:light;--ink:#253249;--muted:#65728a;--paper:#fff8eb;--accent:#ef725e;--shadow:#d6e0d5;--card:#fff;--mint:#bcebd6}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 12% 12%,#ffe8b7 0%,transparent 36%),radial-gradient(circle at 91% 90%,#c6f2ec 0%,transparent 44%),var(--paper);font-family:ui-rounded,"Avenir Next",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);min-height:100dvh;overscroll-behavior-y:none}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;color:inherit;cursor:pointer;border:0}button:focus-visible,a:focus-visible{outline:3px solid #2c85dd;outline-offset:3px}button:active{transform:translateY(2px);box-shadow:none}a{color:inherit}#app{max-width:480px;min-height:100dvh;margin:auto;padding: max(10px,env(safe-area-inset-top)) 13px max(10px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:9px}.top{display:flex;align-items:center;justify-content:space-between;gap:8px}.brand{display:flex;align-items:center;gap:9px;font-weight:950;letter-spacing:-.7px;line-height:1.05}.logo{background:#293950;color:#fff;font-size:23px;width:42px;height:42px;display:grid;place-items:center;border-radius:12px;box-shadow:0 4px 0 #9db6a9}.brand small{display:block;font-size:10px;color:#788091;letter-spacing:1.4px;margin-top:5px}.pill{padding:8px 11px;border-radius:14px;background:#fff9e9;font-size:12px;font-weight:800;border:1px solid #e4d5b6}.top-actions{display:flex;gap:5px}.progress{display:flex;align-items:center;gap:9px;font-size:11px;font-weight:850}.track{height:8px;flex:1;background:#e1e1d6;border-radius:9px;overflow:hidden}.fill{height:100%;background:#37bd93;border-radius:9px;transition:width .35s}.hero{display:flex;justify-content:space-between;align-items:flex-end;margin:1px 1px 0}.eyebrow{color:#eb715e;font-size:10px;letter-spacing:1.5px;font-weight:900}.hero h1{font-size:clamp(22px,5vw,30px);margin:2px 0;letter-spacing:-1.3px;line-height:1.06}.genre{background:#fce49b;font-size:11px;font-weight:850;border-radius:10px;padding:7px 10px;white-space:nowrap}.card{background:#fff;padding:9px;border:1px solid #f0dccc;border-radius:24px;box-shadow:0 6px 0 #e1d5c2,0 14px 25px #6c644916;overflow:hidden}.stage{position:relative;overflow:hidden;border-radius:17px;background:#c3e7c1;line-height:0;width:100%;aspect-ratio:360/320;touch-action:none}.stage canvas{width:100%;height:100%;display:block;image-rendering:pixelated;touch-action:none}.stage:focus-within{outline:2px solid #326e9c}.hud{position:absolute;top:9px;left:10px;right:10px;display:flex;justify-content:space-between;pointer-events:none;gap:4px;line-height:1.2}.hud span{background:#fffceded;border:1px solid #fff;padding:5px 8px;border-radius:9px;font-size:11px;font-weight:900;box-shadow:0 2px 0 #00000010}.instructions{font-size:12px;line-height:1.4;font-weight:650;min-height:32px;color:#58667a;margin:8px 3px 6px}.controls{display:flex;justify-content:center;gap:7px;align-items:center;min-height:58px;padding:1px 0 3px}.controls button{background:#edf3ee;border:1px solid #c9dcd0;border-radius:13px;box-shadow:0 3px 0 #c7d7ce;height:51px;min-width:55px;padding:0 13px;display:grid;place-items:center;font-size:22px;font-weight:950;touch-action:none;user-select:none}.controls button.primary{background:#ffb353;border-color:#e99c41;box-shadow:0 3px 0 #d88d3c;min-width:105px;font-size:16px}.controls button.soft{background:#f7e8fa;border-color:#e2c8e7;box-shadow:0 3px 0 #e2c8e7;font-size:12px}.controls button.held{transform:translateY(3px);box-shadow:none;background:#b7e8d6}.bottom{display:flex;align-items:center;gap:8px;justify-content:space-between;margin:4px 0 0}.softbtn{background:#fff9e9;border-radius:11px;padding:8px 11px;border:1px solid #e8d7b8;font-size:12px;font-weight:750;white-space:nowrap}.mini{font-size:10px;color:#768092;text-align:center;line-height:1.45}.swipe{touch-action:none;flex:1;text-align:center;user-select:none;line-height:1.2;background:transparent;color:#697688;font-size:11px;font-weight:850;padding:6px;border-radius:13px}.swipe b{display:block;font-size:15px;color:#d47763}.credit{font-size:10px;color:#748094;display:flex;align-items:center;justify-content:space-between;gap:7px}.credit a{text-decoration:none;border-bottom:1px dashed #a6a9ae}.overlay{position:absolute;inset:0;line-height:1.2;display:grid;place-items:center;background:#ffefbf;z-index:3;text-align:center;padding:18px}.overlay[hidden],dialog[hidden]{display:none}#overlayContent{width:100%;max-width:300px}.portalScene{width:100%;max-width:300px;position:relative;overflow:hidden;border-radius:16px;background:linear-gradient(#c7e9fd 0 68%,#8ccd8e 68%);height:146px;margin:10px auto 4px;border:4px solid #fff8ee;box-shadow:0 5px 0 #e7bd75}.portalDoor{position:absolute;right:52px;bottom:19px;width:62px;height:105px;background:#493869;border:6px solid #a579ee;box-shadow:5px 0 #62449b,-5px 0 #62449b;perspective:180px}.doorPanel{position:absolute;inset:0;background:repeating-linear-gradient(90deg,#f5a95e 0 10px,#eb984e 10px 13px);border:5px solid #f6cd82;transform-origin:left;animation:openDoor 1.8s both}.doorPanel:after{content:"";position:absolute;right:7px;top:49%;width:7px;height:7px;background:#5f4052}.pixelWalker{position:absolute;width:32px;height:42px;bottom:20px;left:13px;image-rendering:pixelated;animation:walkIn 1.8s linear both}.pixelWalker svg{width:100%;height:100%;display:block}.pixelWalker .leg{animation:steps .22s steps(2,end) infinite alternate}@keyframes steps{to{transform:translateY(-4px)}}@keyframes openDoor{0%,38%{transform:rotateY(0)}70%,100%{transform:rotateY(-82deg)}}@keyframes walkIn{0%{transform:translateX(0)}45%{left:36%;transform:scale(1)}80%{opacity:1;left:calc(100% - 104px);transform:scale(.86)}100%{left:calc(100% - 89px);transform:scale(.55);opacity:0}}.ovtitle{font-size:27px;font-weight:1000;letter-spacing:-1px;margin:0}.ovsmall{font-size:12px;font-weight:750;color:#68583e;margin:5px 0}.ovbutton{background:#ef725e;color:#fff;padding:10px 15px;border-radius:12px;font-weight:850;box-shadow:0 3px 0 #bb4c45}.atlas{border:0;max-width:min(440px,95vw);width:100%;border-radius:21px;padding:17px;box-shadow:0 15px 60px #20304440;color:var(--ink)}.atlas::backdrop{background:#23334f9b}.atlas h2{margin:0;font-size:24px}.atlas p{font-size:13px;color:var(--muted)}.atlasList{display:grid;gap:8px}.atlasList button{background:#f0f8ed;border:1px solid #c9e2d3;padding:14px;border-radius:14px;display:flex;align-items:center;justify-content:space-between;font-weight:850;text-align:left}.atlasList span{font-size:11px}.atlasList button:disabled{background:#f2f1eb;border-color:#deded6;color:#9299a2;cursor:not-allowed;box-shadow:none}.softbtn:disabled{cursor:not-allowed}.atlas footer{display:flex;justify-content:space-between;gap:10px;margin-top:15px;font-size:13px;align-items:center}.atlas footer a{font-size:12px}.toast{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);background:#2b3852e8;color:white;border-radius:10px;font-size:12px;font-weight:800;text-align:center;padding:9px 12px;line-height:1.3;white-space:nowrap;pointer-events:none}.toast:empty{display:none}.noMotion *{animation-duration:.15s!important}@media(prefers-reduced-motion:reduce){*{animation-duration:.15s!important;transition-duration:.15s!important}}@media(max-width:360px){.controls button{min-width:43px;padding:0 8px}.controls{gap:5px}.controls button.primary{min-width:86px}.top-actions{gap:3px}.pill{padding:7px 8px}}@media(min-width:600px){#app{padding-top:20px;padding-bottom:20px;max-width:455px}.stage{max-height:min(43vh,375px);width:min(100%,48.375vh);margin:auto;aspect-ratio:360/320}.hero h1{font-size:29px}}@media(max-height:720px){#app{gap:6px;padding-top:6px;padding-bottom:5px}.stage{max-height:41dvh;width:min(100%,46.125dvh);margin:auto}.hero h1{font-size:22px}.logo{width:35px;height:35px}.controls{min-height:46px}.controls button{height:43px}.instructions{margin:6px 2px;min-height:24px}.card{padding:7px}.credit{font-size:9px}.bottom{margin-top:0}}
-.controls button{touch-action:manipulation}.controls .tiny{font-size:13px;min-width:36px;padding:0 6px}.controls{gap:4px}</style></head><body><main id="app"><header class="top"><div class="brand"><span class="logo" aria-hidden="true">▦</span><div>LevelAtlas<small>POCKET / 百关无界</small></div></div><div class="top-actions"><button class="pill" id="lang">EN</button><button class="pill" id="openMap">▦ 地图</button></div></header><div class="progress"><span id="progressText">0 / 100</span><div class="track"><div class="fill" id="fill"></div></div><span id="builtText">1/3 已解锁</span></div><section class="hero"><div><div class="eyebrow" id="number">LEVEL 001 / 100</div><h1 id="title">天空群岛</h1></div><span class="genre" id="genre">平台跳跃</span></section><section class="card"><div class="stage" id="stage"><canvas id="game" width="360" height="320" aria-label="Game play area"></canvas><div class="hud"><span id="hud1"></span><span id="hud2"></span></div><div class="toast" id="toast" role="status"></div><div class="overlay" id="overlay" hidden><div id="overlayContent"></div></div></div><p class="instructions" id="tip"></p><div class="controls" id="controls" aria-label="Game controls"></div></section><div class="bottom"><button class="softbtn" id="restart">↻ 重开本关</button><button id="swipe" class="swipe" aria-label="Swipe to navigate unlocked levels"><b>⌃</b><span id="swipetext">通关后自动进入下一关</span></button><button class="softbtn" id="next">下一关 →</button></div><div class="credit"><span id="credit">原创原型 · LevelAtlas</span><a href="https://github.com/PromptMonk/LevelAtlas" id="contribute">参与共创 ↗</a></div></main><dialog class="atlas" id="map"><h2 id="mapTitle">百关地图</h2><p id="mapDescription"></p><div class="atlasList" id="mapList"></div><footer><a href="https://github.com/PromptMonk/LevelAtlas/issues" id="makeLevel">创作你的关卡 ↗</a><button class="softbtn" id="resetPocket">清空进度</button><button class="softbtn" id="closeMap">关闭</button></footer></dialog>
+.controls button{touch-action:manipulation}.controls .tiny{font-size:13px;min-width:36px;padding:0 6px}.controls{gap:4px}#app[hidden],#cover[hidden]{display:none}
+#cover{position:relative;height:100vh;height:100dvh;min-height:510px;overflow:hidden;text-align:center;background:#72ceff;color:#193252;isolation:isolate}
+#panorama{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+#cover canvas{image-rendering:pixelated}
+#coverLang{position:absolute;right:max(14px,env(safe-area-inset-right));top:max(10px,env(safe-area-inset-top));border:2px solid #253f64;background:#fffcedee;box-shadow:0 3px #253f64;border-radius:10px;font-size:14px;font-weight:900;width:58px;height:44px}
+#cover h1{margin:0;position:absolute;top:11%;left:0;width:100%;line-height:1}
+#wordmark{display:block;margin:auto;width:min(91%,70vh,630px);height:auto}
+#cover h1 span{display:block;margin:1.7vh auto 0;font-size:clamp(22px,4vh,42px);font-weight:1000;letter-spacing:.32em;padding-left:.32em;text-shadow:0 2px #fffbdc}
+#cover p{position:absolute;width:100%;top:29%;margin:0;font:bold clamp(12px,1.9vh,20px)/1.25 system-ui;letter-spacing:.035em}
+#launch{position:absolute;bottom:max(6%,env(safe-area-inset-bottom));width:100%;color:#fff}
+#play{background:#ffd555;color:#222e4e;border:4px solid #152343;box-shadow:inset 0 5px #fff398,inset 0 -6px #f59a39,0 5px #101d37;min-height:clamp(56px,8.7vh,82px);width:min(72%,330px);border-radius:14px;font-size:clamp(19px,2.8vh,28px);font-weight:950;touch-action:manipulation}
+#play:before{content:"";display:inline-block;border:9px solid transparent;border-left:14px solid currentColor;vertical-align:-1px}
+#play:active{transform:translateY(4px)}
+#destination{display:block;font:700 clamp(12px,1.7vh,17px) system-ui;letter-spacing:.07em;margin-top:2.3vh;color:#dafaff;text-shadow:0 2px #112641}
+#home{padding:0;background:none;text-align:left}
+#home small{letter-spacing:0}
+@media(max-height:650px){#cover h1{top:12%}#cover h1 span{margin-top:1vh}#cover p{top:30%}#launch{bottom:4%}}
+</style></head><body><section id="cover" aria-label="LevelAtlas · 百关无界">
+  <canvas id="panorama" height="320" aria-hidden="true"></canvas>
+  <button id="coverLang" type="button">EN</button>
+  <h1><canvas width="245" height="39" id="wordmark" aria-label="LevelAtlas">LevelAtlas</canvas>
+  <span>百关无界</span></h1>
+  <p>100 Levels. 100 Visions. One World.</p>
+  <div id="launch"><button id="play"></button><small id="destination"></small></div>
+</section>
+<main id="app" hidden><header class="top"><button class="brand" id="home"><span class="logo" aria-hidden="true">⌂</span><span>LevelAtlas<small id="homeText"></small></span></button><div class="top-actions"><button class="pill" id="lang">EN</button><button class="pill" id="openMap">▦ 地图</button></div></header><div class="progress"><span id="progressText">0 / 100</span><div class="track"><div class="fill" id="fill"></div></div><span id="builtText">1/3 已解锁</span></div><section class="hero"><div><div class="eyebrow" id="number">LEVEL 001 / 100</div><h1 id="title">天空群岛</h1></div><span class="genre" id="genre">平台跳跃</span></section><section class="card"><div class="stage" id="stage"><canvas id="game" width="360" height="320" aria-label="Game play area"></canvas><div class="hud"><span id="hud1"></span><span id="hud2"></span></div><div class="toast" id="toast" role="status"></div><div class="overlay" id="overlay" hidden><div id="overlayContent"></div></div></div><p class="instructions" id="tip"></p><div class="controls" id="controls" aria-label="Game controls"></div></section><div class="bottom"><button class="softbtn" id="restart">↻ 重开本关</button><button id="swipe" class="swipe" aria-label="Swipe to navigate unlocked levels"><b>⌃</b><span id="swipetext">通关后自动进入下一关</span></button><button class="softbtn" id="next">下一关 →</button></div><div class="credit"><span id="credit">原创原型 · LevelAtlas</span><a href="https://github.com/PromptMonk/LevelAtlas" id="contribute">参与共创 ↗</a></div></main><dialog class="atlas" id="map"><h2 id="mapTitle">百关地图</h2><p id="mapDescription"></p><div class="atlasList" id="mapList"></div><footer><a href="https://github.com/PromptMonk/LevelAtlas/issues" id="makeLevel">创作你的关卡 ↗</a><button class="softbtn" id="resetPocket">清空进度</button><button class="softbtn" id="closeMap">关闭</button></footer></dialog>
 <script src="./pocket/sky.js"></script><script src="./pocket/ice.js"></script><script src="./pocket/nova.js"></script><script>
 'use strict';
 const $=id=>document.getElementById(id), C=$('game'),cx=C.getContext('2d'),W=360,H=320;
@@ -27,12 +52,171 @@ function cleared(){if(transition)return;transition=true;held.clear();if(!state.c
 function finish(){++epoch;$('overlayContent').innerHTML=`<p class="ovtitle">${T(`已探索 ${state.cleared.length} 个世界！`,`Worlds explored: ${state.cleared.length}!`)}</p><p class="ovsmall">${T('97 个世界等待开发者创作。','97 worlds await their creators.')}</p><button class="ovbutton" id="again">${T('再玩一次','Play again')}</button><p><a href="https://github.com/PromptMonk/LevelAtlas">${T('加入全球共创 ↗','Build a level ↗')}</a></p>`;$('again').onclick=()=>load(0)}
 function isUnlocked(n){return Number.isInteger(n)&&n>=0&&n<meta.length&&Array.from({length:n},(_,i)=>i).every(i=>state.cleared.includes(i))}
 function highestUnlocked(){let n=0;while(n+1<meta.length&&isUnlocked(n+1))n++;return n}
-function refresh(){document.documentElement.lang=state.lang==='zh'?'zh-CN':'en';const m=meta[index];$('title').textContent=T(m.zh,m.en);$('genre').textContent=T(m.gz,m.ge);$('number').textContent=`LEVEL ${String(index+1).padStart(3,'0')} / 100`;$('progressText').textContent=T(`${state.cleared.length} / 100 已通关`,`${state.cleared.length} / 100 cleared`);$('fill').style.width=state.cleared.length+'%';$('builtText').textContent=T(`${highestUnlocked()+1}/${meta.length} 已解锁`,`${highestUnlocked()+1}/${meta.length} unlocked`);$('tip').textContent=T(m.tipz,m.tipe);$('lang').textContent=T('EN','中文');$('openMap').textContent=T('▦ 地图','▦ Atlas');$('restart').textContent=T('↻ 重开本关','↻ Restart');const canNext=isUnlocked(index+1);$('next').textContent=index===meta.length-1?T('最后一关','Final level'):canNext?T('下一关 →','Next →'):T('🔒 下一关','🔒 Next');$('next').disabled=!canNext||transition;$('next').style.opacity=$('next').disabled?'.5':'1';$('swipetext').textContent=canNext?T('上滑此处 · 进入下一关','Swipe up · next level'):T('通关后自动进入下一关','Clear to unlock the next world');$('swipe').setAttribute('aria-label',canNext?T('前往下一关','Go to next level'):T('下一关尚未解锁','Next level locked'));if(index===meta.length-1)$('swipetext').textContent=T('上滑已到底 · 下滑回玩','Last world · swipe down to replay');$('credit').textContent=T('原创原型 · LevelAtlas','Original prototype · LevelAtlas');$('contribute').textContent=T('参与共创 ↗','Contribute ↗');$('mapTitle').textContent=T('百关地图','The Atlas');$('mapDescription').textContent=T('依次通关解锁新世界；已解锁关卡可以回玩。97 个位置等待共创。','Clear worlds in order to unlock the next. Replay unlocked levels. 97 slots await creators.');$('closeMap').textContent=T('关闭','Close');$('resetPocket').textContent=T('清空进度','Reset');$('makeLevel').textContent=T('创作你的关卡 ↗','Build your level ↗');$('mapList').replaceChildren(...meta.map((m,i)=>{const b=document.createElement('button');b.append(`${String(i+1).padStart(3,'0')} · ${T(m.zh,m.en)}`);const s=document.createElement('span');const unlocked=isUnlocked(i);b.disabled=!unlocked;s.textContent=!unlocked?T('🔒 待解锁','🔒 Locked'):state.cleared.includes(i)?T('✓ 已通关','✓ Cleared'):T('开始玩 →','Play →');b.append(s);b.onclick=()=>{if(!isUnlocked(i))return;$('map').close();load(i)};return b}))}
+function refresh(){$('homeText').textContent=T('返回标题页','Title screen');document.documentElement.lang=state.lang==='zh'?'zh-CN':'en';const m=meta[index];$('title').textContent=T(m.zh,m.en);$('genre').textContent=T(m.gz,m.ge);$('number').textContent=`LEVEL ${String(index+1).padStart(3,'0')} / 100`;$('progressText').textContent=T(`${state.cleared.length} / 100 已通关`,`${state.cleared.length} / 100 cleared`);$('fill').style.width=state.cleared.length+'%';$('builtText').textContent=T(`${highestUnlocked()+1}/${meta.length} 已解锁`,`${highestUnlocked()+1}/${meta.length} unlocked`);$('tip').textContent=T(m.tipz,m.tipe);$('lang').textContent=T('EN','中文');$('openMap').textContent=T('▦ 地图','▦ Atlas');$('restart').textContent=T('↻ 重开本关','↻ Restart');const canNext=isUnlocked(index+1);$('next').textContent=index===meta.length-1?T('最后一关','Final level'):canNext?T('下一关 →','Next →'):T('🔒 下一关','🔒 Next');$('next').disabled=!canNext||transition;$('next').style.opacity=$('next').disabled?'.5':'1';$('swipetext').textContent=canNext?T('上滑此处 · 进入下一关','Swipe up · next level'):T('通关后自动进入下一关','Clear to unlock the next world');$('swipe').setAttribute('aria-label',canNext?T('前往下一关','Go to next level'):T('下一关尚未解锁','Next level locked'));if(index===meta.length-1)$('swipetext').textContent=T('上滑已到底 · 下滑回玩','Last world · swipe down to replay');$('credit').textContent=T('原创原型 · LevelAtlas','Original prototype · LevelAtlas');$('contribute').textContent=T('参与共创 ↗','Contribute ↗');$('mapTitle').textContent=T('百关地图','The Atlas');$('mapDescription').textContent=T('依次通关解锁新世界；已解锁关卡可以回玩。97 个位置等待共创。','Clear worlds in order to unlock the next. Replay unlocked levels. 97 slots await creators.');$('closeMap').textContent=T('关闭','Close');$('resetPocket').textContent=T('清空进度','Reset');$('makeLevel').textContent=T('创作你的关卡 ↗','Build your level ↗');$('mapList').replaceChildren(...meta.map((m,i)=>{const b=document.createElement('button');b.append(`${String(i+1).padStart(3,'0')} · ${T(m.zh,m.en)}`);const s=document.createElement('span');const unlocked=isUnlocked(i);b.disabled=!unlocked;s.textContent=!unlocked?T('🔒 待解锁','🔒 Locked'):state.cleared.includes(i)?T('✓ 已通关','✓ Cleared'):T('开始玩 →','Play →');b.append(s);b.onclick=()=>{if(!isUnlocked(i))return;$('map').close();load(i)};return b}))}
 function load(n){if(!isUnlocked(n)){toast(T('请先通关前面的关卡！','Clear the previous worlds first!'));return false}++epoch;index=n;state.last=index;save();transition=false;held.clear();$('overlay').hidden=true;$('toast').textContent='';game=[sky,ice,nova][index]();refresh();game.setup();game.draw();return true;}
 function next(){if(transition||index>=meta.length-1)return;if(!isUnlocked(index+1)){toast(T('先完成当前关卡，再打开下一扇门！','Clear this level to open the next door!'));return}load(index+1)}
-function loop(now){const dt=Math.min(.035,(now-last)/1000||.016);last=now;if(game&&!transition&&!$('map').open){game.update?.(dt);game.draw()}requestAnimationFrame(loop)}
+function loop(now){const dt=Math.min(.035,(now-last)/1000||.016);last=now;if(atTitle){const frame=motion.matches?0:Math.floor(now/145);if(frame!==painted){landscape(frame);painted=frame}}else if(game&&!transition&&!$('map').open){game.update?.(dt);game.draw()}requestAnimationFrame(loop)}
 $('lang').onclick=()=>{if(transition)return;state.lang=T('en','zh');save();refresh();game.setup();game.draw()};$('restart').onclick=()=>load(index);$('next').onclick=next;$('openMap').onclick=()=>{held.clear();$('map').showModal()};$('closeMap').onclick=()=>$('map').close();$('resetPocket').onclick=()=>{if(confirm(T('清空当前设备的口袋版通关进度？','Reset Pocket progress on this device?'))){state.cleared=[];save();$('map').close();load(0)}};let sy=null;$('swipe').onpointerdown=e=>{sy=e.clientY;$('swipe').setPointerCapture(e.pointerId)};$('swipe').onpointerup=e=>{if(sy!==null&&sy-e.clientY>23)next();else if(sy!==null&&e.clientY-sy>23&&!transition&&index>0)load(index-1);sy=null};$('swipe').onclick=e=>{if(e.detail===0)next()};
-const keymap={ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right',ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',' ':'jump',z:'undo',h:'hint',r:'reset','1':'power','2':'shield'};window.addEventListener('keydown',e=>{if($('map').open||transition)return;const k=keymap[e.key];if(k){e.preventDefault();held.add(k);if(!e.repeat)game?.press?.(k)}});window.addEventListener('keyup',e=>held.delete(keymap[e.key]));window.addEventListener('blur',()=>held.clear());
+const keymap={ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right',ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',' ':'jump',z:'undo',h:'hint',r:'reset','1':'power','2':'shield'};window.addEventListener('keydown',e=>{if(atTitle||$('map').open||transition)return;const k=keymap[e.key];if(k){e.preventDefault();held.add(k);if(!e.repeat)game?.press?.(k)}});window.addEventListener('keyup',e=>held.delete(keymap[e.key]));window.addEventListener('blur',()=>held.clear());
 for(const type of ['pointerdown','pointermove','pointerup','pointercancel'])C.addEventListener(type,e=>{if(transition||$('map').open)return;const r=C.getBoundingClientRect();if(type==='pointerdown')C.setPointerCapture(e.pointerId);game?.pointer?.(type,(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height,e.pointerId)});
-load(Math.min(index,highestUnlocked()));requestAnimationFrame(loop);
+// A tiny bitmap alphabet drawn specifically for the title.
+function paintLogo(){
+ const c=$('wordmark').getContext('2d')
+ const glyphs={L:[16,16,16,16,16,16,31],E:[31,16,16,30,16,16,31],V:[17,17,17,17,17,10,4],A:[14,17,17,31,17,17,17],T:[31,4,4,4,4,4,4],S:[15,16,16,14,1,1,30]}
+ for(let pass=0;pass<3;pass++)[...'LEVELATLAS'].forEach((letter,i)=>{
+ glyphs[letter].forEach((row,y)=>{
+ for(let bit=0;bit<5;bit++)if(row&(16>>bit)){
+ const x=3+4*(6*i+bit)+(i>=5?3:0),h=3+4*y
+ c.fillStyle=pass===0?'#193252':pass===1?'#26456b':i<5?(y<5?'#fffef1':'#c5efff'):(y<5?'#ffdf54':'#ffac38')
+ if(pass===2){c.fillRect(x,h,4,4);if(y===0){c.fillStyle='#fff9';c.fillRect(x,h,4,1)}}
+ else c.fillRect(x-3,h-3+(pass?0:5),10,10)
+ }
+ })
+ })
+}
+function landscape(frame=0){
+ const el=$('panorama'),ctx=el.getContext('2d')
+ const w=Math.max(148,Math.round(320*el.clientWidth/(el.clientHeight||1))||150)
+ if(el.width!==w)el.width=w
+ const center=Math.floor(w/2),ink='#203356'
+ let seed=418
+ const rand=n=>(seed=seed*16807%2147483647)%n
+ const box=(x,y,a,b,color)=>{ctx.fillStyle=color;ctx.fillRect(Math.floor(x)+center,Math.floor(y),a,b)}
+ function orb(x,y,r,c){
+ for(let j=-r;j<=r;j++){const half=Math.round(Math.sqrt(r*r-j*j));box(x-half,y+j,half*2+1,1,c)}
+ }
+ function spark(x,y,c,r=2){box(x-r,y,r*2+1,1,c);box(x,y-r,1,2*r+1,c)}
+ const g=ctx.createLinearGradient(0,0,0,225)
+ ;['#53bffa','#88e2fa','#ffedba','#ffb180'].forEach((c,i)=>g.addColorStop([0,.51,.84,1][i],c))
+ box(-center,0,w,320,g)
+ orb(-9,165,31,'#fff9cf');orb(-9,165,26,'#fffde7')
+ function cloud(x,y,k){
+ for(const [a,b,r] of [[-9,0,4],[-4,-3,5],[2,-5,7],[8,-2,4],[12,0,3]]){
+ orb(x+a*k,y+b*k,r*k,'#fffef1')
+ }
+ box(x-17*k,y+1,35*k,3*k,'#ffecd5')
+ box(x-11*k,y+4,17*k,k,'#ffdccb')
+ box(x-21*k,y+3,6*k,k,'#fffdf2')
+ }
+ for(let i=-Math.ceil(w/180);i<=Math.ceil(w/180);i++){
+ let x=i*110+Math.round(3*Math.sin(frame/14))
+ cloud(x-27,132+Math.round(6*Math.sin(i*4)),1)
+ if(i!==0)cloud(x+32,154+Math.round(9*Math.sin(i*3.6)),1)
+ if(i===0||i===-1)cloud(x+55,114,1)
+ else cloud(x+58,86+Math.round(27*Math.cos(i*2)),2)
+ }
+ for(let i=0;i<33;i++){
+ const x=rand(190)-95,y=10+rand(151)
+ if(Math.abs(x)>71||y>106||y<24)spark(x,y,'#fff',1+Number((frame+i)%11<3))
+ }
+ for(let layer=0;layer<2;layer++)for(let x=-center;x<=center;x+=2){
+ const y=Math.round(187+layer*15+11*Math.cos(x*.084+layer)+6*Math.sin(x*.18)+rand(3))
+ box(x,y,2,233-y,layer?'#62b6c4':'#9fcfce')
+ }
+ box(-center,212,w,108,'#4ca9b8')
+ for(let i=0;i<w;i++)box(rand(w)-center,212+rand(38),rand(10)+2,1,'#ffe9b889')
+ for(let i=-Math.ceil(w/150);i<=Math.ceil(w/150);i++)cloud(i*108-53,238,2)
+ function island(x,y,r,top,grass){
+ for(let j=-r;j<=r;j+=2){
+ const h=Math.round((r-Math.abs(j))*.67)+6+rand(6)
+ box(x+j,y,2,h,ink)
+ box(x+j,y,2,h-3,['#465678','#364268','#5a5f80'][rand(3)])
+ box(x+j,y,2,4+rand(6),'#855361')
+ box(x+j,y,2,3+rand(4),grass);box(x+j,y-1,2,3,top)
+ if(!rand(4)){box(x+j,y+2,1,rand(13)+5,grass);box(x+j,y-3,1,3,top)}
+ }
+ }
+ function gate(x,y,k,trim,glow){
+ const b=(a,d,l,h,c)=>box(x+a*k,y+d*k,l*k,h*k,c)
+ for(let j=0;j<4;j++){
+ const a=[9,8,6,4][j],height=[18,21,23,24][j]
+ b(-a,-height,2*a,height,ink);b(1-a,1-height,2*a-2,height-1,trim)
+ }
+ b(-6,-18,12,18,ink);b(-4,-20,8,4,ink)
+ b(-5,-17,10,17,glow);b(-3,-19,6,5,glow)
+ b(-4,-16,8,16,'#fffbd8');b(-2,-18,4,18,'#fffef5')
+ for(const dx of [-8,7]){
+ b(dx,-17,1,16,'#ffffff88')
+ for(const dy of [-16,-9,-3])b(dx-1,dy,3,1,ink)
+ }
+ b(-2,-24,4,3,ink);b(-1,-24,2,2,'#ffdf58')
+ b(-11,-1,22,2,ink);b(-10,-1,20,1,trim)
+ spark(x+1,y-8*k,glow,1+frame%3)
+ }
+ function tree(x,y,ice){
+ box(x-1,y-19,3,20,ink)
+ if(ice){for(let j=0;j<3;j++)for(let h=0;h<7;h++){
+ let l=h+j
+ box(x-l,y-28+j*6+h,2*l+1,2,h<4?'#f8feff':'#3f87af')
+ }}else for(const [dx,dy] of [[0,0],[-6,2],[6,3],[1,-4]]){
+ orb(x+dx,y-16+dy,7,'#db6381');orb(x+dx,y-18+dy,6,'#ff9294');orb(x+dx-1,y-20+dy,4,'#ffd0ad')
+ }
+ }
+ island(-59,168,24,'#ffdb65','#ed8764');tree(-68,167,false);gate(-50,167,1,'#ff7355','#ffaa4f')
+ island(59,151,23,'#fcfdff','#6bc8ea');tree(67,150,true);tree(76,150,true);gate(50,150,1,'#577cef','#54e3ff')
+ for(let i=0;i<5;i++){
+ const x=-47+4*i,y=178+6*i
+ box(x,y,7,4,'#695873');box(x,y,7,2,'#ffc46b')
+ }
+ for(let i=0;i<4;i++){
+ const x=46-5*i,y=162+5*i
+ box(x,y,6,4,'#415988');box(x,y,6,2,'#e9ffff')
+ }
+ // Farther cliffs and forests frame the foreground on wide screens.
+ for(let j=0;j<2;j++)for(let a=-center;a<=center;a+=3){
+ const h=Math.floor(247+19*j-34*Math.min(1,Math.abs(a)/110)+9*Math.cos(a*.08)+rand(6))
+ box(a,h,3,320-h,j?'#193858':'#247081')
+ if(!rand(4))for(let z=0;z<9;z++)box(a-Math.floor(z/2),h-16+2*z,1+2*Math.floor(z/2),3,j?'#193858':'#247081')
+ }
+ island(0,218,55,'#c4ec57','#319d71')
+ for(let i=0;i<28;i++){
+ const x=rand(104)-52;if(Math.abs(x)<36)continue
+ const h=3+rand(6);box(x,218-h,1,h,'#328058');spark(x,218-h,['#ff7e74','#fffad2','#ffd03d'][rand(3)],1)
+ }
+ gate(18,216,2,'#ab81f8','#ffb8fa')
+ for(let j=0;j<3;j++)box(-3-j*2,218+j*2,42+j*4,2,['#efc8a6','#ac8390','#685375'][j])
+ // Explorer and windblown scarf.
+ const lift=Number(frame%12<5)
+ const sprite=['   kkkkkk   ','  krrrrrrk  ',' krrryyrrrk ',' krrkkkkkkkk',' kkkksssssk ',' kbbksskskk ','  kbksskskk ','  kkksssssk ',' krrrrrrrk  ','kkkyyyyykk  ','kokbbbwbbk  ','kokbbbwbksk ','kkkbbbbbk k ','  kkkkkkk   ','  kddkkddk  ','  kkkk kkkk ']
+ const palette={k:ink,r:'#ff584b',y:'#ffce58',s:'#ffcb8e',b:'#347ec2',o:'#bd6a41',w:'#fffce0',d:'#6f4761'}
+ sprite.forEach((row,j)=>[...row].forEach((v,i)=>{if(palette[v])box(-30+i*2,185+j*2+(j<8?lift:0),2,2,palette[v])}))
+ box(-34,201,10,4,'#f34844');box(-41,199+lift*2,9,4,'#ff5940');box(-44,198+lift*2,5,2,'#ff5940')
+ for(const [x,y] of [[-3,181],[34,177],[16,157],[-31,165]])spark(x,y,'#fff',2+Number(frame%8<4))
+}
+let atTitle=true,painted=-1
+const motion=matchMedia('(prefers-reduced-motion: reduce)')
+function titleScreen(){
+ atTitle=true
+ held.clear()
+ $('app').hidden=true
+ $('cover').hidden=false
+ document.documentElement.lang=T('zh-CN','en')
+ $('coverLang').textContent=T('EN','中文')
+ const returning=!!game||state.cleared.length>0
+ $('play').textContent=returning?T('继续冒险','Continue'):T('开始闯关','Start adventure')
+ const info=meta[index]
+ $('destination').textContent='LEVEL '+String(index+1).padStart(3,'0')+'   ·   '+T(info.zh,info.en)
+ paintLogo()
+ landscape()
+ painted=0
+}
+$('coverLang').onclick=()=>{state.lang=T('en','zh');save();titleScreen()}
+$('home').onclick=()=>{
+ if(transition){ // Leave a completed world at its legal successor.
+ ++epoch; transition=false;game=null;index=Math.min(index+1,highestUnlocked());state.last=index;save()
+ }
+ titleScreen()
+}
+$('play').onclick=()=>{
+ atTitle=false
+ $('cover').hidden=true
+ $('app').hidden=false
+ if(game){refresh();game.setup();game.draw()}
+ else load(index)
+}
+window.addEventListener('resize',()=>{if(atTitle)landscape()})
+index=Math.min(index,highestUnlocked())
+titleScreen()
+requestAnimationFrame(loop)
+
 </script></body></html>

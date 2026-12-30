@@ -76,6 +76,11 @@ function make(saved = {}) {
     confirm: () => true,
   });
   vm.runInContext(source, c);
+  assert.equal(nodes.get("cover").hidden, false);
+  assert.equal(vm.runInContext("game", c), null);
+  assert.deepEqual(JSON.parse(stored), saved);
+  nodes.get("play").onclick();
+  assert.equal(nodes.get("cover").hidden, true);
   return {
     run: (s) => vm.runInContext(s, c),
     nodes,
@@ -159,6 +164,13 @@ let theta=(i+${wave * 2})*2.47;game.pointer('pointerdown',180+131*Math.cos(theta
 }
 enter();
 assert.deepEqual(a.save().cleared, [0, 1, 2]);
+// Returning to the title during the completion animation persists the legal successor.
+const exiting = make({last:0,cleared:[],lang:"zh"});
+exiting.run("cleared()");
+exiting.nodes.get("home").onclick();
+assert.equal(exiting.run("index"),1);
+assert.equal(exiting.save().last,1);
+assert.deepEqual(exiting.save().cleared,[0]);
 const reload = make(a.save());
 assert.equal(reload.run("index"), 2);
 assert.equal(reload.run("load(0)"), true);
