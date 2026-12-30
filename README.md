@@ -9,10 +9,11 @@ LevelAtlas is an open-source browser game built as a relay of independent mini-g
 
 ## Play online / 在线试玩
 
-- [Pocket Edition · 手机新版](https://promptmonk.github.io/LevelAtlas/pocket.html) — three new mobile-first worlds, automatic pixel-door transitions and sequential unlocking (swipe only to unlocked worlds).
-- [Classic Edition · 经典版](https://promptmonk.github.io/LevelAtlas/classic.html) — original V0.1 map and three original prototypes. Progress is stored separately.
+**[Play LevelAtlas / 开始闯关](https://promptmonk.github.io/LevelAtlas/)**
 
-Pocket v0.2 is a self-contained UX prototype with three new original games (platformer, crate puzzle, rescue action). The Classic edition retains the modular sandboxed level API. The next iteration should move Pocket worlds onto the same per-level isolation contract before accepting external Pocket contributions. 97 Pocket slots are still open.
+A portrait-first experience with three original worlds (platformer, crate puzzle, rescue action), automatic pixel-door transitions, and sequential unlocking. The next world opens only after clearing the previous one; unlocked levels can be replayed. 97 slots await creators.
+
+手机竖屏优先，三种原创玩法，通关后自动开启下一关。已解锁关卡可以回玩。
 
 ## Try the prototype / 本地试玩
 
@@ -26,6 +27,8 @@ Open http://localhost:8080. No build step or external dependencies. Progress is 
 
 ## Contribution / 参与共创
 
+The modular runtime contract is being adapted to the Pocket experience. Submit an issue with your level idea first; the existing `levels/template/` and `docs/LEVEL_API.md` are development references until the next Pocket API is ready.
+
 1. Open an issue with your level idea and proposed slot. A maintainer confirms the slot before development.
 2. Copy `levels/template/` to the assigned folder, write your own mechanics and include credits and asset licensing.
 3. Add metadata to `levels.json` and test your level in the game shell on desktop and mobile.
@@ -33,8 +36,8 @@ Open http://localhost:8080. No build step or external dependencies. Progress is 
 
 ## Roadmap / 路线图
 
-- V0.1: static shell, 100-position map, 3 working levels, local progress, contributor credits.
 - V0.2 Pocket preview: portrait touch controls, three new games, automatic progression, sequential unlocking, local progress.
+- Regression test: `node pocket-unlock.test.cjs`.
 - Next: modular Pocket level contract, accessibility and quality improvements.
 - Future: community level events, vetted translations, verified scoring if needed.
 
