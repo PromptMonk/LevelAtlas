@@ -7,6 +7,13 @@ LevelAtlas is an open-source browser game built as a relay of independent mini-g
 
 百关无界是一款全球共创的开源网页游戏。每一关都可以由不同的创作者设计，使用不同主题、风格和玩法，共享关卡地图与通关进度。欢迎所有玩家和开发者参与。
 
+## Play online / 在线试玩
+
+- [Pocket Edition · 手机新版](https://promptmonk.github.io/LevelAtlas/pocket.html) — three new mobile-first worlds, automatic pixel-door transitions and swipe-to-preview.
+- [Classic Edition · 经典版](https://promptmonk.github.io/LevelAtlas/classic.html) — original V0.1 map and three original prototypes. Progress is stored separately.
+
+Pocket v0.2 is a self-contained UX prototype with three new original games (platformer, crate puzzle, rescue action). The Classic edition retains the modular sandboxed level API. The next iteration should move Pocket worlds onto the same per-level isolation contract before accepting external Pocket contributions. 97 Pocket slots are still open.
+
 ## Try the prototype / 本地试玩
 
 Python 3 or any static HTTP server is sufficient. From this directory:
@@ -27,7 +34,8 @@ Open http://localhost:8080. No build step or external dependencies. Progress is 
 ## Roadmap / 路线图
 
 - V0.1: static shell, 100-position map, 3 working levels, local progress, contributor credits.
-- V0.2: contributor workflow, more levels, accessibility and quality improvements.
+- V0.2 Pocket preview: portrait touch controls, three new games, automatic progression, local progress.
+- Next: modular Pocket level contract, accessibility and quality improvements.
 - Future: community level events, vetted translations, verified scoring if needed.
 
 [Design and product goals](docs/PRODUCT.md) · [Sprint 0](docs/SPRINT_0.md)
